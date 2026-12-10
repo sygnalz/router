@@ -1,5 +1,5 @@
 # Prerequisites:
-#   - Go 1.25+
+#   - Go 1.26+ (see go.mod)
 #   - sqlc (go install github.com/sqlc-dev/sqlc/cmd/sqlc@v1.30.0)
 #   - golang-migrate (brew install golang-migrate)
 #   - CompileDaemon for `make dev` (go install github.com/githubnemo/CompileDaemon@latest)
